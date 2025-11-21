@@ -1,0 +1,395 @@
+ :root {
+     --padding: 8px;
+     --padding: 6px;
+     --border-radius: 10px;
+     --scroolbar-with: 14px;
+ }
+
+ * {
+     margin: 0px;
+     padding: 0px;
+     box-sizing: border-box;
+ }
+
+ .page {
+     display: flex;
+     flex-direction: column;
+     height: 100vh;
+     gap: var(--padding);
+     padding: var(--padding);
+ }
+
+ .page>* {
+     /* cibler tout les enfants enfant de l'éléments de classe page */
+     background: lightgray;
+     padding: 1rem;
+     border: 1px solid gray;
+ }
+
+ .main {
+     flex: 1;
+
+     /* contrecarrer les styles de page */
+     padding: 0px;
+     background: white;
+     overflow-y: auto;
+ }
+
+ .main>* {
+     background: white;
+     padding: var(--padding);
+     border: 1px solid rgb(0, 0, 0);
+     flex: 1;
+     padding: 30px;
+     background: #f7f7f7;   
+     overflow-y: auto;
+     border-radius: 10px;
+     
+ }
+
+
+ .header,
+ .footer {
+     font-size: 1.5em;
+     font-weight: bolder;
+     display: flex;
+     gap: 8px;
+     align-items: center;
+ }
+
+ .aside {
+     width: 100px;
+ }
+
+ .content {
+     border:none;
+     margin: auto;
+     background: white;
+     min-width: 500px;
+      max-width: 1000px;
+      margin: auto;
+ }
+
+ .menu {
+     display: flex;
+     gap: 20px;
+     flex-wrap: wrap;
+     padding: 3px;
+     
+ }
+
+ .menuItem {
+     flex: 0; 
+     padding: 4px 12px;
+     font-size: 0.60em;
+     font-weight: bold;
+     text-decoration: none;
+     color: dodgerblue;
+     border: 1px solid rgb(9, 24, 232);
+     border-radius: 999px;
+     gap: 8px;
+     flex-wrap: wrap;
+     background-color: #f5f5f5;
+     box-shadow: 0px 1px 3px rgba(0,0,0,0.1);
+
+
+ }
+
+ .selectedItem {
+     color: blue;
+ }
+
+ .favicon {
+     height: 32px;
+     width: 32px;
+ }
+
+ /*** classes pour l'apparence de la barre de défilement ***/
+ ::-webkit-scrollbar {
+     border-radius: var(--border-radius);
+     width: var(--scroolbar-with);
+ }
+
+ ::-webkit-scrollbar-track {
+     box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+     border-radius: var(--border-radius);
+ }
+
+ ::-webkit-scrollbar-thumb {
+     border-radius: var(--border-radius);
+     box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.5);
+ }
+ .image-accueil {
+    width: 300px;
+    max-width: 300px;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto; 
+}
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+    font-family: 'Poppins', sans-serif;
+}
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    font-family: 'poppins', sans-serif;
+}
+.discipline4-img {
+     width: 100%;
+     max-width: 500px;
+     box-shadow: 0px 4px 12px rgba(212, 1, 1, 0.15);
+     margin-bottom: 20px;
+     border-radius: 14px;
+     display: block;
+     margin: 0 auto;
+}
+.avatar {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #1a73e8;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    display: block;
+    margin: auto;
+}
+.texteintro {
+    margin-bottom: 10px;
+    text-align: justify;
+}
+.info-moi {
+    margin-top: 10px;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+.alignement {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.info-moi h2 {
+    font-size: 1.2em;
+    margin-bottom: 8px;
+}
+.info-moi ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+.discipline4-position {
+    display: grid;
+    grid-template-columns: 1.1fr 1.6fr;
+    gap: 20px;
+    margin-top: 20px;
+    align-items: center;
+}
+.discipline-haut{
+    padding: 20px;
+    background: linear-gradient(to right, #0d47a1, #1976d2);
+    border-radius: 20px;
+    color: white;
+    margin-bottom: 20px;
+}
+.discipline4-image-card {
+    background: linear-gradient(135deg, #4ba5e4, #ffffff);
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0px 6px 18px rgba(200, 40, 40, 0.12);
+    width: fit-content;
+}
+.discipline4-text {
+    background: #ffffff;
+    padding: 20px 25px;
+    border-radius: 14px;
+    box-shadow: 0px 4px 16px rgba(0,0,0,0.12);
+    border-left: 6px solid #0d47a1; 
+}
+.discipline4-resume {
+    margin-top: 40px;
+    padding: 20px 25px;
+    background: #f5f9ff; 
+    border-left: 6px solid #0d47a1; 
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.12);
+} 
+.discipline3-titre {
+     background: #e3f2fd;
+     padding: 20px 25px;
+     border-radius: 14px;
+     margin-bottom: 25px;
+     
+}
+.discipline-soustitre {
+    color: #020202;
+    font-size: 1em;
+}
+.discipline3-video {
+    display: flex;
+    justify-content: center;
+    margin: 25px 0;
+}
+.video-carte {
+    background: #e3f2fd;            
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 0px 4px 14px rgba(0,0,0,0.15);
+    max-width: 600px;
+    
+}
+.content-texte3 {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    border-left: 6px solid #1976d2;  
+}
+.discipline2-entete {
+    background: #c9f3cd; 
+    padding: 28px 32px;
+    border-left: 6px solid #1b5e20; 
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0px 4px 14px rgba(0,0,0,0.13);
+}
+.discipline2-positionement {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+.card2-video {
+    background: #e3f2fd;                  
+    padding: 22px;
+    border-radius: 16px;
+    box-shadow: 0px 4px 14px rgba(0,0,0,0.15);
+    max-width: 700px;
+    width: 100%;
+}
+.content-texte2 p {
+    margin-bottom: 12px;
+    line-height: 1.7;
+    text-align: justify;
+    font-size: 1.02em;
+}
+.ia-video {
+    display: flex;
+    justify-content: right;
+    margin: 20px 0 25px;
+}
+.card1-video {
+    background: #e3f2fd;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    max-width: 700px;
+    width: 100%;
+}
+.video1-content {
+    position: relative;
+    width: 60%; 
+    border-radius: 18px;
+    overflow: hidden;
+}
+.text-ia {
+    background: white;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    padding: 25px 35px;
+    border-radius: 18px;
+    border-left: 6px solid #7c4dff;
+    box-shadow: 0px 4px 16px rgba(0,0,0,0.12);
+}
+/* ---------- Accueil : bloc intro ---------- */
+
+.accueil-intro {
+    max-width: 900px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.accueil-intro p {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+/* Image d'accueil déjà stylée ? Sinon : */
+.image-accueil {
+    width: 100%;
+    max-width: 420px;
+    display: block;
+    margin: 20px auto 0;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+
+/* ---------- Accueil : bloc "Ce que vous allez trouver ici" ---------- */
+
+.accueil-section {
+    max-width: 900px;
+    margin: 0 auto 30px;
+    background: #f5f9ff;
+    padding: 25px 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.accueil-section h2 {
+    margin-bottom: 10px;
+    font-size: 1.6em;
+    color: #0d47a1;
+}
+
+.accueil-section-intro {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* Liste moderne avec badges numérotés */
+
+.accueil-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.accueil-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.accueil-badge {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    border-radius: 50%;
+    background: #1a73e8;
+    color: white;
+    font-weight: bold;
+    font-size: 0.9em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3px;
+}
+
+.accueil-list li strong {
+    color: #1a1a1a;
+}
+
+
+
+@media screen and (max-width: 700px) {
+    .accueil-section {
+        padding: 18px 16px;
+    }
+}
+
+
